@@ -4,10 +4,10 @@
 # each machine supplies in HOMEBREW_GITHUB_API_TOKEN (needs read access to sozo-design/sozo-mirror releases). Without it
 # the download is refused (404) and brew says so. See docs/signing-and-release.md section 5.
 cask "sozo-mirror" do
-  version "0.1.0"
-  sha256 "51f8d2fd114431b91fc7b6012ba57ec5babf7c49027be190cf50c26619c017fc"
+  version "0.1.1"
+  sha256 "f0a6003a253e2261ee597131cfdf1c1826ea738a7b0155aa00cd90ff28b87318"
 
-  url "https://api.github.com/repos/sozo-design/sozo-mirror/releases/assets/810334966",
+  url "https://api.github.com/repos/sozo-design/sozo-mirror/releases/assets/810474956",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
