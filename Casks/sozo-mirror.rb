@@ -2,8 +2,8 @@
 #
 # The files are published in the PUBLIC release repository, so no token is needed to install or upgrade.
 cask "sozo-mirror" do
-  version "0.4.1"
-  sha256 "be8a9389bf0d2ee6b1b67c3d3cdfaf38e7c0b20c3b54d2a444d649e9df40c4e8"
+  version "0.5.0"
+  sha256 "59cc49e13d33173f990ace46e73c3836ae302801888923558acdadb65ac9b912"
 
   url "https://github.com/sozo-design/sozo-mirror-cli/releases/download/v#{version}/sozo-mirror-#{version}-macos-arm64.zip"
   name "SOZO Mirror"
